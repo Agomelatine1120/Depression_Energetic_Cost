@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+inputs/
+outputs/
+*.nii
+*.nii.gz
+*.dcm
+*.mat
+*.npy
+*.npz
+*.tsv
+*.csv
+*.xlsx
